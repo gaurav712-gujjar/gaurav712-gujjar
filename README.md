@@ -125,17 +125,71 @@ class GauravGocher:
 
 <div align="center">
 
-| 🚀 Project | 📝 Description | 🛠️ Stack |
-|:---|:---|:---|
-| 🏠 **[Real Estate WhatsApp AI Agent](https://github.com/gaurav712-gujjar/realestate-whatsapp-agent)** | WhatsApp assistant (Groq Llama 3.3 + OpenAI fallback) for property search & lead capture, English/Hinglish, with webhook verification & retry logic. | Flask, LangChain, Groq, WhatsApp Cloud API, SQLite |
-| 🛍️ **[VyapaarSetu](https://github.com/gaurav712-gujjar/vyapaarsetu)** | Omnichannel commerce platform for Indian small businesses — WhatsApp/Instagram/web storefront, Razorpay payments, event-queue pipeline with dead-letter handling. | FastAPI, MySQL, React, Razorpay, Groq LLM |
-| 🎧 **[Customer Support Agent](https://github.com/gaurav712-gujjar/Customer-Support-Agent)** | Multi-agent support system — intent detection → MySQL tool-calling agent → response generator, built purely on LangChain Agents (no LangGraph). | LangChain, Groq, MySQL, FastAPI |
-| ☎️ **[AI Calling Agent](https://github.com/gaurav712-gujjar/AI_Calling_Agent)** | Bilingual voice AI course counselor handling real-time calls, RAG-based course recommendations, objection handling, and CSV lead capture. | Python, VideoSDK, Gemini Live API, FAISS |
-| 📄 **[PDF Document Classifier](https://github.com/gaurav712-gujjar/pdf-document-classifier-ml)** | ML classifier sorting PDFs into 6 categories using TF-IDF + Logistic Regression, with confidence scoring and graceful handling of corrupted files. | Scikit-learn, NLTK, pdfplumber |
-| 📑 **[Resume Preprocessor](https://github.com/gaurav712-gujjar/Resume-Preprocessor)** | Resume parsing & preprocessing pipeline for extracting structured candidate data. | Python, NLP |
-| 🧠 **[CNN Image Classifier — DLOps Pipeline](https://github.com/gaurav712-gujjar/DLOP-S)** | Config-driven CNN pipeline (ingestion → training → evaluation → deployment) with DVC versioning & CI/CD validation. | TensorFlow/Keras, DVC, GitHub Actions |
-| ⚙️ **[N8N Workflows](https://github.com/gaurav712-gujjar/N8N-WORKFLOWS)** | Collection of production n8n automations — AI agents, Groq LLM, Telegram/WhatsApp bots, Google Sheets. | n8n, Groq, Automation |
-| 🎨 **[Trendy Website](https://github.com/gaurav712-gujjar/Trendy-Website)** | Modern responsive website build/experiment. | HTML, CSS, JS |
+<!--PROJECTS:START-->
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/realestate-whatsapp-agent"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%8F%A0+Real+Estate+WhatsApp+AI+Agent" alt="🏠 Real Estate WhatsApp AI Agent"/></a>
+<p>WhatsApp assistant (Groq Llama 3.3 + OpenAI fallback) for property search &amp; lead capture, English/Hinglish, with webhook verification &amp; retry logic.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=Flask&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=LangChain&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Groq&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=WhatsApp%20Cloud%20API&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=SQLite&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/realestate-whatsapp-agent"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/vyapaarsetu"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%9B%8D%EF%B8%8F+VyapaarSetu" alt="🛍️ VyapaarSetu"/></a>
+<p>Omnichannel commerce platform for Indian small businesses — WhatsApp/Instagram/web storefront, Razorpay payments, event-queue pipeline with dead-letter handling.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=MySQL&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=React&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Razorpay&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Groq%20LLM&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/vyapaarsetu"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/Customer-Support-Agent"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%8E%A7+Customer+Support+Agent" alt="🎧 Customer Support Agent"/></a>
+<p>Multi-agent support system — intent detection → MySQL tool-calling agent → response generator, built purely on LangChain Agents (no LangGraph).</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=LangChain&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Groq&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=MySQL&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/Customer-Support-Agent"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/AI_Calling_Agent"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%E2%98%8E%EF%B8%8F+AI+Calling+Agent" alt="☎️ AI Calling Agent"/></a>
+<p>Bilingual voice AI course counselor handling real-time calls, RAG-based course recommendations, objection handling, and CSV lead capture.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=Python&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=VideoSDK&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Gemini%20Live%20API&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=FAISS&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/AI_Calling_Agent"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/pdf-document-classifier-ml"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%93%84+PDF+Document+Classifier" alt="📄 PDF Document Classifier"/></a>
+<p>ML classifier sorting PDFs into 6 categories using TF-IDF + Logistic Regression, with confidence scoring and graceful handling of corrupted files.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=Scikit-learn&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=NLTK&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=pdfplumber&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/pdf-document-classifier-ml"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/Resume-Preprocessor"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%93%91+Resume+Preprocessor" alt="📑 Resume Preprocessor"/></a>
+<p>Resume parsing &amp; preprocessing pipeline for extracting structured candidate data.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=Python&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=NLP&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/Resume-Preprocessor"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/DLOP-S"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%A7%A0+CNN+Image+Classifier+%E2%80%94+DLOps+Pipeline" alt="🧠 CNN Image Classifier — DLOps Pipeline"/></a>
+<p>Config-driven CNN pipeline (ingestion → training → evaluation → deployment) with DVC versioning &amp; CI/CD validation.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=TensorFlow/Keras&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=DVC&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/DLOP-S"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/N8N-WORKFLOWS"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%E2%9A%99%EF%B8%8F+N8N+Workflows" alt="⚙️ N8N Workflows"/></a>
+<p>Collection of production n8n automations — AI agents, Groq LLM, Telegram/WhatsApp bots, Google Sheets.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=n8n&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Groq&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=Automation&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/N8N-WORKFLOWS"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<table width="100%"><tr><td align="center">
+<a href="https://github.com/gaurav712-gujjar/Trendy-Website"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%8E%A8+Trendy+Website" alt="🎨 Trendy Website"/></a>
+<p>Modern responsive website build/experiment.</p>
+<p><img src="https://img.shields.io/static/v1?label=&message=HTML&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=CSS&color=2d1b69&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=&message=JS&color=2d1b69&style=flat-square"/></p>
+<p><a href="https://github.com/gaurav712-gujjar/Trendy-Website"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+
+<!--PROJECTS:END-->
 
 <br/>
 
