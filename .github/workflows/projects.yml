@@ -1,0 +1,36 @@
+import json, urllib.request, urllib.parse, html
+
+USER = "gaurav712-gujjar"
+END = "<!--PROJECTS:END-->"
+
+def card(name, repo, desc, stack, live=""):
+    title = urllib.parse.quote_plus(name)
+    badges = " ".join(
+        f'<img src="https://img.shields.io/static/v1?label=&message={urllib.parse.quote(s)}&color=2d1b69&style=flat-square"/>'
+        for s in stack)
+    demo = (f'<a href="{live}"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-ff6b35?style=for-the-badge"/></a> '
+            if live else "")
+    return f'''<table width="100%"><tr><td align="center">
+<a href="{repo}"><img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=1500&color=FF6B35&center=true&vCenter=true&width=600&height=40&lines={title}" alt="{html.escape(name)}"/></a>
+<p>{html.escape(desc)}</p>
+<p>{badges}</p>
+<p>{demo}<a href="{repo}"><img src="https://img.shields.io/badge/CODE-1a0533?style=for-the-badge&logo=github"/></a></p>
+</td></tr></table>
+'''
+
+def main():
+    url = f"https://api.github.com/users/{USER}/repos?per_page=100&sort=created"
+    with open("README.md", encoding="utf-8") as f:
+        readme = f.read()
+    for r in json.load(urllib.request.urlopen(url)):
+        link = r["html_url"]
+        if "featured" not in r["topics"] or f'href="{link}"' in readme:
+            continue
+        new = card(r["name"], link, r["description"] or "",
+                   [t for t in r["topics"] if t != "featured"], r["homepage"] or "")
+        readme = readme.replace(END, new + "\n" + END)
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(readme)
+
+if __name__ == "__main__":
+    main()
